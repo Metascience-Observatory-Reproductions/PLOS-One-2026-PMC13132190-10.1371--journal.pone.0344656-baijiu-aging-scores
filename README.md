@@ -198,3 +198,7 @@ cd rngdetect_replay_kit && python replay.py
 ```
 
 **Funding stated** (Funding statement). "This study was supported by the following grants: ① Research on Artificial Intelligence Sample enhancement modeling technology and device for online rapid detection of liquor fermentation parameters (Item No: 2024YFFK0426); ② Based on ultra high resolution mass spectrometry and three dimensional fluorescence spectroscopy Aging changes of Sichuan Luzhou flavor liquor base liquor at different aging stages Research on Characteristics (Item No: SCSJS2024002). The funders had no role in study design, data collection and analysis, decision to publish, or preparation of the manuscript."
+
+## Important
+
+Findings discussed in this README file are presented for informational purposes only. Nothing shown or expressed is intended to be an accusation of misconduct against any party, nor should be used in place of an independent investigation by responsible authorities. We believe the material included here is accurate; however, this material has not been independently verified, audited, or tested. We cannot and do not guarantee that it is error-free. Everything here is based on publicly available information, which may be incomplete or in error. Additional information, such as raw data or clarification by the authors, could affect the information presented and any concerns expressed. So far as we know, none of the authors involved in the production of this material have any financial conflicts of interest with the research or researchers discussed.
