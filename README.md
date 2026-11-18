@@ -11,6 +11,10 @@
 
 He Q, Han G, Yao H, Wang J, Geng D, Han Q, Wang X, Tang K. "Research on the aging characteristics of base liquor in Sichuan Province's strong Aroma Baijiu at different aging periods using mass spectrometry and 3D fluorescence spectroscopy methods". *PLOS One* 21(4): e0344656 (2026). DOI: [10.1371/journal.pone.0344656](https://doi.org/10.1371/journal.pone.0344656). Europe PMC: [PMC13132190](https://europepmc.org/article/PMC/PMC13132190).
 
+## Important
+
+Findings discussed in this README file are presented for informational purposes only. Nothing shown or expressed is intended to be an accusation of misconduct against any party, nor should be used in place of an independent investigation by responsible authorities. We believe the material included here is accurate; however, this material has not been independently verified, audited, or tested. We cannot and do not guarantee that it is error-free. Everything here is based on publicly available information, which may be incomplete or in error. Additional information, such as raw data or clarification by the authors, could affect the information presented and any concerns expressed. So far as we know, none of the authors involved in the production of this material have any financial conflicts of interest with the research or researchers discussed.
+
 ## Dataset
 
 Two supplementary spreadsheets from the PMC Open Access copy of the article (`pone.0344656.s001.xlsx`, `pone.0344656.s002.xlsx`), each with one sheet (`Sheet1`) holding a `Group` column and two component columns:
@@ -198,7 +202,3 @@ cd rngdetect_replay_kit && python replay.py
 ```
 
 **Funding stated** (Funding statement). "This study was supported by the following grants: ① Research on Artificial Intelligence Sample enhancement modeling technology and device for online rapid detection of liquor fermentation parameters (Item No: 2024YFFK0426); ② Based on ultra high resolution mass spectrometry and three dimensional fluorescence spectroscopy Aging changes of Sichuan Luzhou flavor liquor base liquor at different aging stages Research on Characteristics (Item No: SCSJS2024002). The funders had no role in study design, data collection and analysis, decision to publish, or preparation of the manuscript."
-
-## Important
-
-Findings discussed in this README file are presented for informational purposes only. Nothing shown or expressed is intended to be an accusation of misconduct against any party, nor should be used in place of an independent investigation by responsible authorities. We believe the material included here is accurate; however, this material has not been independently verified, audited, or tested. We cannot and do not guarantee that it is error-free. Everything here is based on publicly available information, which may be incomplete or in error. Additional information, such as raw data or clarification by the authors, could affect the information presented and any concerns expressed. So far as we know, none of the authors involved in the production of this material have any financial conflicts of interest with the research or researchers discussed.
